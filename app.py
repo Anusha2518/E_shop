@@ -9,7 +9,7 @@ def home():
 
 @app.route("/login")
 def login():
-    return "Login coming soon"
+    return "Login successfull😊😁"
 
 @app.route("/products")
 def product():
